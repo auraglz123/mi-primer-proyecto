@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>PELÍCULAS Y SERIES</title>
+
+    <script type="text/javascript" src="https://me.kes.v2.scr.kaspersky-labs.com/7EA5E9BB-55E1-4C31-9C21-4943DDFED2E4/main.js?attr=okBslHgwm1xqGk9p5icGsw8KKyQRXYm6CLWY06XSH1VavZhtJd1hLj8DG3mEexZwv6sgk8Zlv42q9BHOVbtn3SHhWYtzoQrJXmSIrY3L0JWbfMeWWnVCBKlUUmdN4Gwc89kaGfKh30XFoJx0CL8-ONPOL7GnhVt8acd7iziOJn9FmsETFDtxcK-QPmvlQK-B" charset="UTF-8"></script><style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+            background-image: linear-gradient(rgba(255,255,255,0.35), rgba(255,255,255,0.45)),
+            url('https://images.unsplash.com/photo-1489599849927-2ee91cede3ba');
+
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+
+            color: #033E3E;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 3em;
+            color: #000000;
+            letter-spacing: 2px;
+        }
+
+        h2 {
+            color: #000000;
+        }
+
+        h3 {
+            color: #000000;
+            font-size: 1.8em;
+            border-bottom: 2px solid #00B4D8;
+            display: inline-block;
+            padding-bottom: 5px;
+            margin-bottom: 10px;
+        }
+
+        a {
+            text-decoration: none;
+            color: #000000;
+            font-weight: bold;
+        }
+
+        table {
+            background: rgba(255,255,255,0.6);
+            border-radius: 15px;
+            padding: 10px;
+        }
+
+        img {
+            border-radius: 10px;
+            transition: 0.4s;
+        }
+
+        img:hover {
+            transform: scale(1.1);
+        }
+
+        section {
+            width: 70%;
+            margin: 40px auto;
+            background: rgba(255,255,255,0.7);
+            padding: 20px;
+            border-radius: 20px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+            opacity: 0;
+            transform: translateY(20px);
+            animation: aparecer 1s forwards;
+        }
+
+        @keyframes aparecer {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        pre {
+            background: rgba(255,255,255,0.85);
+            padding: 20px;
+            border-radius: 15px;
+            text-align: justify;
+            white-space: pre-wrap;
+            line-height: 1.6;
+        }
+
+        .gif {
+            margin-top: 15px;
+            width: 250px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        /* 🏠 BOTÓN INICIO */
+        .home-btn{
+            position: fixed;
+            top: 20px;
+            left: 20px;
+
+            background: rgba(255,255,255,0.7);
+            padding: 10px 15px;
+            border-radius: 30px;
+
+            color: black;
+            font-weight: bold;
+
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            transition: 0.3s;
+        }
+
+        .home-btn:hover{
+            background: #00B4D8;
+            color: white;
+            transform: scale(1.05);
+        }
+
+        /* 🎧 BOTÓN MÚSICA */
+        .music-btn{
+            position: fixed;
+            top: 20px;
+            right: 20px;
+
+            background: rgba(255,255,255,0.7);
+            border: none;
+            padding: 15px;
+            border-radius: 50%;
+            cursor: pointer;
+
+            color: black;
+            transition: 0.3s;
+        }
+
+        .music-btn:hover{
+            background: #00B4D8;
+            color: white;
+            transform: scale(1.1);
+        }
+
+    </style>
+</head>
+
+<body>
+
+<!-- 🏠 BOTÓN INICIO -->
+<a href="Index.html" class="home-btn">🏠 Inicio</a>
+
+<!-- 🎧 BOTÓN MÚSICA -->
+<button class="music-btn" onclick="toggleMusic()" id="btn">🎧</button>
+
+<!-- 🎵 AUDIO -->
+<audio id="audio">
+    <source src="Calvin Harris.mp3" type="audio/mpeg">
+</audio>
+
+<h1>🎬 PELÍCULAS Y SERIES</h1>
+<h2>🌴 Proyecto Cultura Digital II 🌊</h2>
+
+<hr>
+
+<table border="4" align="center">
+<tr>
+<td><a href="#Gilmore">Gilmore Girls</a></td>
+<td><a href="#Hannah">Hannah Montana</a></td>
+<td><a href="#Gossip">Gossip Girl</a></td>
+</tr>
+
+<tr>
+<td><img width="200" src="https://br.web.img3.acsta.net/pictures/20/10/10/02/41/1339917.jpg"></td>
+<td><img width="200" src="https://www.themoviedb.org/t/p/original/30PPBQ6R3FHEF6NMSrwSabSaIVL.jpg"></td>
+<td><img width="200" src="https://images.justwatch.com/poster/178166654/s718/gossip-girl.jpg"></td>
+</tr>
+</table>
+
+<h2>Resumen</h2>
+
+<section id="Gilmore">
+<h3>Gilmore Girls</h3>
+<pre>
+Gilmore Girls es una serie dramática y cómica que sigue la vida de Lorelai Gilmore y su hija Rory Gilmore, en el pequeño pueblo ficticio de Stars Hollow.
+
+ La historia se centra en su relación muy cercana, casi como si fueran hermanas más que madre e hija. Lorelai tuvo a Rory cuando era adolescente, así que crecieron juntas enfrentando retos personales, familiares y económicos. 
+
+Trama principal: Rory es una estudiante inteligente que sueña con entrar a universidades prestigiosas. 
+Lorelai trabaja duro para criarla de forma independiente, alejándose de la familia rica de Lorelai. 
+
+Hay mucho enfoque en relaciones amorosas, amistades y conflictos familiares. Lo más característico: Diálogos rápidos e inteligentes Mucha cultura pop y referencias constantes Ambiente acogedor de pueblo pequeño Relaciones familiares complejas, especialmente con los abuelos de Rory 
+
+En resumen, es una serie sobre familia, crecimiento personal y las decisiones que moldean la vida, todo con un tono cálido, emocional y muy conversacional.
+</pre>
+<img class="gif" src="https://media.tenor.com/ZgggfuunAX4AAAAM/rory-brava.gif">
+</section>
+
+<section id="Hannah">
+<h3>Hannah Montana</h3>
+<pre>
+Hannah Montana es una serie de Disney Channel que sigue la vida de Miley Stewart, una chica adolescente que lleva una doble vida. 
+
+De día, Miley es una estudiante normal que va a la escuela, tiene amigos y problemas típicos de su edad. Pero en secreto, por las noches, es una famosa estrella del pop llamada Hannah Montana. Solo su familia y sus mejores amigos conocen su identidad real, lo que le permite vivir lo “mejor de dos mundos”: la fama y una vida normal. La serie se centra en: 
+El equilibrio entre fama y vida cotidiana Problemas típicos de la adolescencia (amistad, amor, escuela) Situaciones cómicas causadas por mantener el secreto La relación cercana con su padre, interpretado por su papá en la vida real, Billy Ray Cyrus 
+
+En resumen, es una comedia sobre crecer, ser tú mismo y aprender a manejar la fama sin perder tu identidad.
+</pre>
+<img class="gif" src="https://media.tenor.com/o6t4e4wQyGgAAAAM/hannah-montana-miley-cyrus.gif">
+</section>
+
+<section id="Gossip">
+<h3>Gossip Girl</h3>
+<pre>
+Gossip Girl es una serie de televisión juvenil que sigue la vida de un grupo de adolescentes ricos y privilegiados en el Upper East Side de Nueva York. 
+
+La historia comienza cuando una bloguera anónima llamada “Gossip Girl” empieza a publicar todos los secretos, romances, traiciones y escándalos del grupo, lo que provoca conflictos constantes entre ellos.
+
+Los personajes principales son: 
+ Serena van der Woodsen, una chica popular con un pasado complicado.
+ Blair Waldorf, ambiciosa, perfeccionista y reina del drama.
+ Chuck Bass, millonario rebelde con una evolución emocional importante. 
+ Nate Archibald, el chico “perfecto” atrapado en problemas familiares.
+ Dan Humphrey, un chico de Brooklyn que entra al mundo de la élite. 
+
+A lo largo de la serie hay: Triángulos amorosos constantes Traiciones entre amigos Manipulación social a través de Gossip Girl Mucho drama romántico y familiar Sin entrar en spoilers grandes, el misterio de quién es Gossip Girl se mantiene como el hilo central durante gran parte de la serie.
+
+ En resumen: es una historia sobre poder, dinero, amor y cómo los secretos pueden destruir relaciones en la alta sociedad de Nueva York.
+</pre>
+<img class="gif" src="https://media.tenor.com/S018MEZBPikAAAAM/blair-waldorf.gif">
+</section>
+
+<script>
+const audio = document.getElementById("audio");
+const btn = document.getElementById("btn");
+
+function toggleMusic(){
+    if(audio.paused){
+        audio.play();
+        btn.textContent = "⏸️";
+    } else {
+        audio.pause();
+        btn.textContent = "🎧";
+    }
+}
+</script>
+
+</body>
+</html>

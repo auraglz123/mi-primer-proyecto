@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html>	
+<head>
+	<title>Mis deportes</title>
+
+	<script type="text/javascript" src="https://gc.kes.v2.scr.kaspersky-labs.com/7EA5E9BB-55E1-4C31-9C21-4943DDFED2E4/main.js?attr=7G11km-vP-BDUNZP99R6boYGYK_Ai4Xh7MUQfTjwmluMBD0p70cJiJvpoUvKaxVLReRNauvgpQQBwpVmVALQxAc-4Jl5gIA4F0uos-Oey4fntiUB9to9qIVEvLjFENBR96z64A3-FK2QZoR7WZaquiI9j5VTGYxmjOwUIBW2czq-2zLa_sJwCbGDl-NgDzmF" charset="UTF-8"></script><style>
+		body{
+			background-color:#8CE2FF;
+			font-family: Arial;
+		}
+
+		.inicio{
+			position: fixed;
+			top: 10px;
+			right: 10px;
+			background-color: #0077b6;
+			color: white;
+			padding: 10px 15px;
+			text-decoration: none;
+			border-radius: 8px;
+			transition: 0.3s;
+		}
+
+		.inicio:hover{
+			background-color: #023e8a;
+			transform: scale(1.1);
+		}
+
+		h1{
+			animation: mover 3s infinite alternate;
+		}
+
+		@keyframes mover{
+			from{
+				transform: translateX(-50px);
+				color: #03045e;
+			}
+			to{
+				transform: translateX(50px);
+				color: #0077b6;
+			}
+		}
+
+		img{
+			width:200px;
+			height:200px;
+			transition: 0.4s;
+			border-radius:10px;
+			filter: brightness(90%);
+		}
+
+		img:hover{
+			transform: scale(1.15);
+			box-shadow: 0px 0px 25px black;
+			filter: brightness(120%);
+			border: 3px solid #0077b6;
+		}
+
+		table{
+			background:white;
+			padding:10px;
+			border-radius:10px;
+		}
+	</style>
+</head>
+
+<body>
+
+	<a href="index.html" class="inicio">🏠 Inicio</a>
+
+	<marquee behavior="scroll" direction="left">
+		<h1 id="top">🤸‍♀️ Mis deportes favoritos 🤸‍♀️</h1>
+	</marquee>
+
+	<center>
+	<table border=1>
+		<tr>
+			<td align=center><a href=#gimnasia>Gimnasia Rítmica</a></td>
+			<td align=center><a href=#ballet>Ballet</a></td>
+			<td align=center><a href=#pilates>Pilates</a></td>
+			<td align=center><a href=#crossfit>CrossFit</a></td>
+		</tr> 
+		<tr>
+			<td><img src="https://cdag.com.gt/wp-content/uploads/2023/11/53232322233_e974f62e25_k-1024x682.jpg"></td>
+			<td><img src="https://pointemagazine.com/wp-content/uploads/2024/06/PTDT-Header-1.png"></td>
+			<td><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoK1ePNkb9Xj4KLpYr109l9zUreXVacz3wOw&s"></td>
+			<td><img src="https://image.tuasaude.com/media/article/ne/lq/crossfit_37303.jpg?width=686&height=487"></td>
+		</tr>
+	</table>
+	</center>
+
+	<h2>Reseñas</h2>
+
+	<section id="gimnasia">
+	<h3>Gimnasia Rítmica</h3>
+	<pre>
+La gimnasia rítmica es un deporte que combina elementos de ballet, danza y gimnasia, 
+utilizando aparatos como cintas, aros, pelotas y mazas. Se caracteriza por la elegancia, 
+coordinación y precisión de los movimientos.
+
+Es una disciplina que requiere gran flexibilidad, concentración y expresión artística, 
+haciendo de cada presentación un espectáculo visual.
+	</pre>
+	</section>
+
+	<section id="ballet">
+	<h3>Ballet</h3>
+	<pre>
+El ballet es una forma de danza clásica que se enfoca en la técnica, la gracia y la 
+expresión corporal. Aunque también es considerado arte, requiere gran esfuerzo físico 
+y disciplina, por lo que puede verse como un deporte.
+
+Se caracteriza por movimientos precisos, equilibrio y posturas elegantes, además de 
+contar historias a través del movimiento.
+	</pre>
+	</section>
+
+	<section id="pilates">
+	<h3>Pilates</h3>
+	<pre>
+El pilates es un método de ejercicio físico que se centra en fortalecer el cuerpo, 
+especialmente el abdomen y la espalda, mejorando la postura y la flexibilidad.
+
+Es ideal para mejorar la salud física y mental, ya que combina respiración, control 
+y concentración en cada movimiento.
+	</pre>
+	</section>
+
+	<section id="crossfit">
+	<h3>CrossFit</h3>
+	<pre>
+El CrossFit es un sistema de entrenamiento de alta intensidad que combina ejercicios 
+de fuerza, resistencia y acondicionamiento físico. Incluye levantamiento de pesas, 
+carreras y ejercicios funcionales.
+
+Es conocido por su intensidad y variedad, siendo una excelente opción para mejorar 
+la condición física general y superar retos personales.
+	</pre>
+	</section>
+
+</body>
+</html>

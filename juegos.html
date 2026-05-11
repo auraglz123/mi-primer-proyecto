@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html>	
+<head>
+	<title>Mis videojuegos</title>
+
+	<script type="text/javascript" src="https://gc.kes.v2.scr.kaspersky-labs.com/7EA5E9BB-55E1-4C31-9C21-4943DDFED2E4/main.js?attr=RK-cyu8ob20uvszwclcWwXj1qQQWEnkKb9u0kqmfriHq6gqow7x3QyDxeHpHnVqLCSr1r45vclGIeVgxTXfEySWbSUpIHVkCtjE5IgEMBLa7P53wg-DPm_nu8JbxMz_KVHorHad1Gd1GbrRa2kvk7pVk1pPhkhnExAwqWHx8Y1hyGbhzBFXV0rDkxoYsmfq4" charset="UTF-8"></script><style>
+		body{
+			background-color:#8CE2FF;
+			font-family: Arial;
+		}
+
+		.inicio{
+			position: fixed;
+			top: 10px;
+			right: 10px;
+			background-color: #0077b6;
+			color: white;
+			padding: 10px 15px;
+			text-decoration: none;
+			border-radius: 8px;
+			transition: 0.3s;
+		}
+
+		.inicio:hover{
+			background-color: #023e8a;
+			transform: scale(1.1);
+		}
+
+		h1{
+			animation: mover 3s infinite alternate;
+		}
+
+		@keyframes mover{
+			from{
+				transform: translateX(-50px);
+				color: #03045e;
+			}
+			to{
+				transform: translateX(50px);
+				color: #0077b6;
+			}
+		}
+
+		img{
+			width:200px;
+			height:200px;
+			transition: 0.4s;
+			border-radius:10px;
+			filter: brightness(90%);
+		}
+
+		img:hover{
+			transform: scale(1.15);
+			box-shadow: 0px 0px 25px black;
+			filter: brightness(120%);
+			border: 3px solid #0077b6;
+		}
+
+		table{
+			background:white;
+			padding:10px;
+			border-radius:10px;
+		}
+	</style>
+</head>
+
+<body>
+
+	<a href="index.html" class="inicio">🏠 Inicio</a>
+
+	<marquee behavior="scroll" direction="left">
+		<h1 id="top">🎮 Mis videojuegos favoritos 🎮</h1>
+	</marquee>
+
+	<center>
+	<table border=1>
+		<tr>
+			<td align=center><a href=#pacman>Pac-Man</a></td>
+			<td align=center><a href=#subway>Subway Surfers</a></td>
+			<td align=center><a href=#roblox>Roblox</a></td>
+			<td align=center><a href=#pou>Pou</a></td>
+		</tr> 
+		<tr>
+			<td><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbS4mplbC0Cfbs11pmyuq_HrThoQiUzWk-2g&s"></td>
+			<td><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVxR7HJ4GusIOMp3GFjVx3sU3Y92vEFDIYiA&s"></td>
+			<td><img src="https://upload.wikimedia.org/wikipedia/commons/7/7e/Roblox_Logo_2022.jpg"></td>
+			<td><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaPNwb9PpMwK57a2ZHczASpLerBFbmxitMYg&s"></td>
+		</tr>
+	</table>
+	</center>
+
+	<h2>Reseñas</h2>
+
+	<section id="pacman">
+	<h3>Pac-Man</h3>
+	<pre>
+Pac-Man es uno de los videojuegos más icónicos de la historia. Fue lanzado en los años 80 
+y consiste en controlar a un personaje que debe comer puntos dentro de un laberinto mientras 
+evita a los fantasmas.
+
+Su jugabilidad simple pero adictiva lo convirtió en un clásico mundial. Además, su diseño 
+colorido y mecánicas fáciles de entender lo hacen accesible para todo tipo de jugadores.
+	</pre>
+	</section>
+
+	<section id="subway">
+	<h3>Subway Surfers</h3>
+	<pre>
+Subway Surfers es un juego móvil tipo "endless runner" donde el jugador corre sin parar 
+mientras esquiva trenes y obstáculos. El objetivo es conseguir la mayor cantidad de puntos 
+y recolectar monedas.
+
+Destaca por sus gráficos coloridos, actualizaciones constantes y su jugabilidad rápida 
+y divertida, lo que lo hace muy popular entre jugadores de todas las edades.
+	</pre>
+	</section>
+
+	<section id="roblox">
+	<h3>Roblox</h3>
+	<pre>
+Roblox es una plataforma de videojuegos en línea donde los usuarios pueden crear y jugar 
+experiencias desarrolladas por otros jugadores. Ofrece una gran variedad de juegos, desde 
+aventuras hasta simuladores.
+
+Es muy popular por su creatividad, interacción social y la posibilidad de que los usuarios 
+desarrollen sus propios mundos virtuales.
+	</pre>
+	</section>
+
+	<section id="pou">
+	<h3>Pou</h3>
+	<pre>
+Pou es un juego móvil donde debes cuidar a una pequeña mascota virtual. El jugador puede 
+alimentarlo, limpiarlo, jugar con él y personalizar su apariencia.
+
+Es un juego sencillo pero entretenido, ideal para pasar el tiempo y desarrollar un vínculo 
+con la mascota virtual.
+	</pre>
+	</section>
+
+</body>
+</html>

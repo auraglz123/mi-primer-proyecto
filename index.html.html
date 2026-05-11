@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Yo Digital</title>
+    <script type="text/javascript" src="https://gc.kes.v2.scr.kaspersky-labs.com/7EA5E9BB-55E1-4C31-9C21-4943DDFED2E4/main.js?attr=o_NyYtTBq5cC-kQWE-9aBxHLmFyyRXxmAOJE1MQ5JludVnb7UjbjNF4V-h5OGw2yYs4bA1-fgtPb3iv0PQrGVTP812LPlhrhdINTBXOhkE2qLDOUlHMVFrUN8gsUmj9mzyPHHTKq8EnWD3QgZv26fK9MNcgQH3H2zXcdBy13eEHABbNGboOjRoee6vd0XxgR" charset="UTF-8"></script><style>
+        /* Fondo */
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-image: url('fondo.jpg'); /* Cambia por tu imagen */
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: center;
+            color: white;
+            text-align: center;
+        }
+
+        /* Título animado */
+        h1 {
+            margin-top: 40px;
+            font-size: 60px;
+            animation: mover 3s infinite alternate;
+        }
+
+        @keyframes mover {
+            from {
+                transform: translateY(0);
+                color: #ffffff;
+            }
+            to {
+                transform: translateY(20px);
+                color: #00ffff;
+            }
+        }
+
+        /* Menú */
+        nav {
+            margin-top: 30px;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        nav ul li {
+            display: inline;
+            margin: 0 20px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: white;
+            font-size: 20px;
+            transition: color 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #00ffff;
+        }
+
+        /* Imagen central */
+        .imagen-central {
+            margin-top: 40px;
+        }
+
+        .imagen-central img {
+            width: 300px;
+            border-radius: 10px;
+            transition: transform 0.5s, box-shadow 0.5s;
+        }
+
+        .imagen-central img:hover {
+            transform: scale(1.1);
+            box-shadow: 0 0 20px #00ffff;
+        }
+
+        /* Reseña */
+        .resena {
+            margin-top: 50px;
+            padding: 20px;
+            background-color: rgba(0,0,0,0.6);
+            width: 60%;
+            margin-left: auto;
+            margin-right: auto;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>YO DIGITAL</h1>
+
+    <nav>
+        <ul>
+            <li><a href="#">Música</a></li>
+            <li><a href="#">Películas</a></li>
+            <li><a href="#">Deportes</a></li>
+            <li><a href="#">Libro</a></li>
+        </ul>
+    </nav>
+
+    <div class="imagen-central">
+        <img src="https://png.pngtree.com/png-vector/20250512/ourmid/pngtree-happy-animated-girl-wearing-orange-dress-waving-hand-with-big-eyes-png-image_16213033.png"> <!-- Cambia por tu imagen -->
+    </div>
+
+    <div class="resena">
+        <h2>Reseña</h2>
+        <p>
+            Aquí puedes agregar una breve reseña sobre tu contenido digital. 
+            Este espacio está diseñado para describir tus gustos, intereses o el propósito de tu sitio web.
+        </p>
+    </div>
+
+</body>
+</html>
